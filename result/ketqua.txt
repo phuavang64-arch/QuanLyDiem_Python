@@ -1,0 +1,14 @@
+KẾT QUẢ CHƯƠNG TRÌNH QUẢN LÝ ĐIỂM
+Học phần: Linux và lập trình mã nguồn mở
+Sinh viên: Vàng A Phùa - Mã SV: 2400796 - Lớp: k4818-cntt1
+Lệnh chạy: python3 src/main.py
+Nguồn dữ liệu: data/sinhvien.csv
+Công thức: điểm trung bình = (điểm Python + điểm CSDL) / 2
+----------------------------------------
+SV01 Nguyen An 7.75 Kha
+SV02 Tran Binh 6.75 Kha
+SV03 Le Chi 9.25 Gioi
+SV04 Pham Dung 5.5 Trung binh
+SV05 Hoang Giang 4.5 Yeu
+Sinh vien co diem cao nhat:
+SV03 Le Chi 9.25
